@@ -1,16 +1,33 @@
-# React + Vite
+# HireFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An applicant tracking system where recruiters post jobs and manage candidates, and candidates browse and apply for jobs.
 
-Currently, two official plugins are available:
+**Live demo:** https://hireflow-psi-rosy.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> Status: in development. Project setup is complete, and the job board is next.
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- ESLint and Prettier
 
-## Expanding the ESLint configuration
+## Planned features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [ ] Job board with search and filters
+- [ ] Job application form
+- [ ] Recruiter and candidate login
+- [ ] Recruiter dashboard
+- [ ] Drag-and-drop hiring pipeline
+
+## Run locally
+
+Requires Node.js 22.12 or newer.
+
+```bash
+git clone https://github.com/priya399/hireflow.git
+cd hireflow
+npm install
+npm run dev
+```
